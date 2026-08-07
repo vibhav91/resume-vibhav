@@ -7,7 +7,7 @@ version: 2
 
 # Personal info
 name: Vibhav Singh
-title: DevOps Engineer
+title: DevOps & Data Engineer
 email: vibhavsingh1991@outlook.com
 website: https://www.vibhav91.github.io/resume-vibhav/
 
@@ -15,106 +15,112 @@ website: https://www.vibhav91.github.io/resume-vibhav/
 darkmode: true
 
 # Social links
-twitter_username: coolhearte
-github_username:  vibhav91
-# stackoverflow_username: "00000001"
-# dribbble_username: jekyll
-# facebook_username: jekyll
-# flickr_username: jekyll
-# instagram_username: jameswgrant
+github_username: vibhav91
 linkedin_username: vibhav91
-# xing_username: jekyll
-# pinterest_username: jekyll
-# youtube_username: globalmtb
-# googleplus_username: +jekyll
-# orcid_username: 0000-0000-0000-0000
-
-# Additional icon links
-#additional_links:
-#- title: itsgoingto.be
-  #icon: fas fa-globe
-  #url: https://www.itsgoingto.be
-# - title: another link
-#   icon: font awesome brand icon name (eg. fab fa-twitter) (https://fontawesome.com/icons?d=gallery&m=free)
-#   url: Link url (eg. https://google.com)
-
-# Google Analytics and Tag Manager
-# Using more than one of these may cause issues with reporting
-# gtm: "GTM-0000000"
-# gtag: "UA-00000000-0"
-# google_analytics: "UA-00000000-0"
 
 # About Section
-# about_title: About Me
 about_profile_image: images/profile.jpg
-about_content: | # this will include new lines to allow paragraphs
-  Hi, my name's Vibhav and I'm a DevOps Engineer. I have experience in making CICD Pipelines and administering Cloud based Infrastructure. I have worked at a number of companies gaining teamwork and leadership skills.
+about_content: |
+  Hi, I'm Vibhav — a DevOps & Data Engineer with 11+ years in IT, working across CI/CD pipelines, infrastructure automation, and Azure cloud ecosystems. I spend my days in <mark>Azure Data Factory</mark>, <mark>Azure Databricks</mark>, and <mark>ADLS Gen2</mark>, and my evenings occasionally arguing with YAML indentation.
 
-  I am most skilled in: <mark>GitHub</mark> , <mark>Microsoft Azure</mark> , <mark>Microsoft ADO</mark> and <mark>Eating Pizza</mark>.
+  I'm most skilled in: <mark>Azure DevOps</mark>, <mark>GitHub Actions</mark>, <mark>Terraform</mark>, and <mark>keeping pipelines green</mark>.
 
 content:
-  - title: Projects # Title for the section
-    layout: list # Type of content section (list/text)
+  - title: Skills
+    layout: text
+    content: |
+      **Data:** Azure Databricks, Azure Data Factory, Azure Synapse Analytics, Azure Data Lake, Azure BLOB, Azure SQL, Azure Functions
+
+      **CI/CD:** Azure DevOps, GitHub Actions, Jenkins, Azure IaaS/PaaS, AWS
+
+      **Configuration Management:** Terraform, Azure CLI, IaC
+
+      **Container Orchestration:** Docker, Docker Compose, Kubernetes
+
+      **Version Control:** Git, GitHub, GitLab, Bitbucket
+
+      **Scripting:** YAML, PowerShell, JSON, Python
+
+  - title: Projects
+    layout: list
     content:
       - layout: top-middle
-        title: Super awesome project
-        link: github.com/sproogen
-        # link_text: Project Website
-        additional_links:
-          - title:  sproogen/modern-resume-theme
-            icon: fab fa-github
-            url: github.com/sproogen/modern-resume-theme
-          # - title:  Github page for project (eg. sproogen/modern-resume-theme)
-          #   icon: fab fa-github
-          #   url: Link to project (eg. sproogen.github.io/modern-resume-theme)
+        title: Self-Service Infrastructure Automation Platform
         quote: >
-          This is probably one of the greatest apps ever created, if you don't agree you're probably wrong.
-        description: | # this will include new lines to allow paragraphs
-          I started this project as a way if learning <mark>React</mark> and it has since grown into a fully fledged app. I have learned many skills through this and been I'm very proud of having this in my portfolio. If you don't have a project as awesome as this I would advise you make one.
+          Because nobody should have to file a ticket just to get a resource group.
+        description: |
+          Built and rolled out a self-service tool for automated Azure infrastructure provisioning using ARM templates, Python, Shell scripting, YAML, and Microsoft Power Automate — cutting down manual infra requests and giving engineers a faster path from "I need this" to "I have this."
 
-  - title: Experience # Title for the section
-    layout: list # Type of content section (list/text)
+  - title: Experience
+    layout: list
     content:
       - layout: left
-        title: The Boring Company
-        link: boringcompany.com
-        # link_text: boringcompany.com
-        sub_title: Senior Network System Administrator
-        caption: November 2017 - Present
+        title: Accenture Solutions Pvt. Ltd.
+        sub_title: Data Engineering Management & Governance Senior Analyst
+        caption: January 2022 - Present
         quote: >
-          Solving 21st century problems by diging holes and making game changing products like the *not a flamethrower*
-        description: | # this will include new lines to allow paragraphs
-            Every company needs its networks properly administered and The Boring Compay is no exception. Digging holes is hard and I play my part making sure the whole company stays connected. I lead a team of 5 people and enjoy driving the company to try new technologies.
+          The bridge between infrastructure and data engineering — mostly holding, occasionally on fire.
+        description: |
+          **Project: GSK (Pharmaceutical)**
+          Work across Azure-based data ecosystems including ADLS Gen2, Azure Data Factory, and Azure Databricks Delta Lake. Set up self-service automation pipelines for infrastructure provisioning using ARM templates, Python, Shell scripting, YAML, and Power Automate. Build and orchestrate ADF pipelines and Data Flows, automating delivery through a CI/CD methodology with ADF and Azure DevOps.
 
-  - title: Education # Title for the section
-    layout: list # Type of content section (list/text)
+          **Project: QBE Insurance**
+          Led migration of version control, artifacts, builds, pipelines, and deployments from heritage tools (SVN, BitBucket, Jenkins, Artifactory, UCD, AWS) to Azure DevOps. Migrated applications to container-based architecture using Docker, improving reliability of dev and test environments, and streamlined collaboration between development and IT operations.
+
+      - layout: left
+        title: Infosys Limited
+        sub_title: Senior Associate Consultant
+        caption: July 2020 - January 2022
+        description: |
+          **Project: RXR Realty (Real Estate / IoT)**
+          Implemented an IoT-based application for smart buildings for RXR Realty, New York. Designed and automated CI/CD pipeline configuration using Azure DevOps and GitHub Actions, set up custom dashboards, alerting, and log monitoring, and implemented blue-green deployments using deployment slots. Built multi-stage Docker images for Node.js web applications and a multi-region setup for latency control and disaster recovery.
+
+      - layout: left
+        title: IBM India Pvt. Ltd.
+        sub_title: Delivery Specialist
+        caption: May 2016 - April 2020
+        description: |
+          **Project: The Co-operative Bank (Banking)**
+          Defined development, test, release, update, and support processes for DevOps operations. Automated infrastructure in IBM Cloud Managed Services with Ansible, helped automate daily manual tasks through BigFix, and supervised and trained team members.
+
+      - layout: left
+        title: HCL Technologies Limited
+        sub_title: Senior Analyst
+        caption: February 2015 - April 2016
+
+  - title: Education
+    layout: list
     content:
       - layout: left
-        title: Harvard University
-        caption: 2010 - 2013
-        sub_title: BSc Computer Science
-        quote: >
-          Established in 1636, Harvard is the oldest higher education institution in the United States, and is widely regarded in terms of its influence, reputation, and academic pedigree as a leading university in not just the US but also the world.
-        description: | # this will include new lines to allow paragraphs
-          During my time at Harvard I learnt most of my key skills that have I have taken through my career such as teamwork and working to tight deadlines. I thouroughly enjoyed my time as university and learnt a lot about a healthy work life balance.
+        title: Amity University
+        caption: 2012 - 2014
+        sub_title: M.Tech, Computer Science & Engineering
+        # Noida
 
-          I spent a lot of my free time as a committee member of the *Harvard Mountaineering Club* taking on roles such as *Trip Secretary* and *Vice-President*.
+      - layout: left
+        title: Sathyabama University
+        caption: 2008 - 2012
+        sub_title: B.Tech, Computer Science & Engineering
+        # Chennai
 
-  - title: A Little More About Me
+  - title: Certifications
     layout: text
-    content: | # this will include new lines to allow paragraphs
-      Alongside my interests in networks and software engineering some of my other interests and hobbies are:
-      - Rock climbing
-      - Gaming
-      - Knitting
-      - [Becoming a ninja](https://www.youtube.com/watch?v=vtg4o__aRMg)
+    content: |
+      - **Microsoft Certified: Azure Fundamentals (AZ-900)** — Complete
+      - **Microsoft Certified: Azure Data Fundamentals (DP-900)** — Complete
+      - **Microsoft Certified Associate: Azure Data Engineer (DP-203)** — Complete
+      - **Databricks Fundamentals — Academy Accreditation** — Complete
+      - **Microsoft Certified: Azure Administrator (AZ-104)** — In Preparation
+      - **Microsoft Certified: Azure DevOps Expert (AZ-400)** — In Preparation
+      - **Certified Kubernetes Administrator (CKA)** — In Preparation
 
-      Look at this cool image  
-      ![Trees](/modern-resume-theme/images/landscape-trees.jpg "Trees")
+  - title: Beyond the Pipeline
+    layout: text
+    content: |
+      When I'm not untangling YAML or watching a build go green, I'm usually chasing the next certification — currently deep in Azure Administrator prep, with Azure Data Engineer (DP-300) queued up next. Slow and steady, mostly steady.
 
 # Footer
 footer_show_references: true
-# references_title: References on request (Override references text)
 
 # Build settings
 remote_theme: sproogen/resume-theme

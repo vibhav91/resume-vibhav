@@ -21,7 +21,7 @@ linkedin_username: vibhav91
 # About Section
 about_profile_image: images/profile.jpg
 about_content: |
-  Hi, I'm Vibhav — a DevOps & Data Engineer with 11+ years in IT, working across CI/CD pipelines, infrastructure automation, and Azure cloud ecosystems. I spend my days in <mark>Azure Data Factory</mark>, <mark>Azure Databricks</mark>, and <mark>ADLS Gen2</mark>, and my evenings occasionally arguing with YAML indentation.
+  Hi, I'm Vibhav — a DevOps & Data Engineer with 12 years in IT, working across CI/CD pipelines, infrastructure automation, and Azure cloud ecosystems. I spend my days in <mark>Azure Data Factory</mark>, <mark>Azure Databricks</mark>, and <mark>ADLS Gen2</mark>, and my evenings occasionally arguing with YAML indentation.
 
   I'm most skilled in: <mark>Azure DevOps</mark>, <mark>GitHub Actions</mark>, <mark>Terraform</mark>, and <mark>keeping pipelines green</mark>.
 
@@ -56,7 +56,7 @@ content:
     content:
       - layout: left
         title: Accenture Solutions Pvt. Ltd.
-        sub_title: Data Engineering Management & Governance Senior Analyst
+        sub_title: Data Engineering Management & Governance Specialist
         caption: January 2022 - Present
         quote: >
           The bridge between infrastructure and data engineering — mostly holding, occasionally on fire.
